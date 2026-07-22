@@ -1,0 +1,14 @@
+C:\Users\caioe\OneDrive\Documentos\Projetos_dotnet\Calculadora\bin\Debug\net10.0\Calculadora.exe
+C:\Users\caioe\OneDrive\Documentos\Projetos_dotnet\Calculadora\bin\Debug\net10.0\Calculadora.deps.json
+C:\Users\caioe\OneDrive\Documentos\Projetos_dotnet\Calculadora\bin\Debug\net10.0\Calculadora.runtimeconfig.json
+C:\Users\caioe\OneDrive\Documentos\Projetos_dotnet\Calculadora\bin\Debug\net10.0\Calculadora.dll
+C:\Users\caioe\OneDrive\Documentos\Projetos_dotnet\Calculadora\bin\Debug\net10.0\Calculadora.pdb
+C:\Users\caioe\OneDrive\Documentos\Projetos_dotnet\Calculadora\obj\Debug\net10.0\Calculadora.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\caioe\OneDrive\Documentos\Projetos_dotnet\Calculadora\obj\Debug\net10.0\Calculadora.AssemblyInfoInputs.cache
+C:\Users\caioe\OneDrive\Documentos\Projetos_dotnet\Calculadora\obj\Debug\net10.0\Calculadora.AssemblyInfo.cs
+C:\Users\caioe\OneDrive\Documentos\Projetos_dotnet\Calculadora\obj\Debug\net10.0\Calculadora.csproj.CoreCompileInputs.cache
+C:\Users\caioe\OneDrive\Documentos\Projetos_dotnet\Calculadora\obj\Debug\net10.0\Calculadora.dll
+C:\Users\caioe\OneDrive\Documentos\Projetos_dotnet\Calculadora\obj\Debug\net10.0\refint\Calculadora.dll
+C:\Users\caioe\OneDrive\Documentos\Projetos_dotnet\Calculadora\obj\Debug\net10.0\Calculadora.pdb
+C:\Users\caioe\OneDrive\Documentos\Projetos_dotnet\Calculadora\obj\Debug\net10.0\Calculadora.genruntimeconfig.cache
+C:\Users\caioe\OneDrive\Documentos\Projetos_dotnet\Calculadora\obj\Debug\net10.0\ref\Calculadora.dll
