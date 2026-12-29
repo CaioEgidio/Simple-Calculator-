@@ -9,7 +9,7 @@ Calculadora de console desenvolvida em C#.
 - Multiplicação
 - Divisão
 
-## Como executar
+## Como executar.
 
 ```bash
 dotnet run
